@@ -1,1 +1,1 @@
-{"version":"8","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/bpcord.zip","note":"BpCord v8 : interface facon Discord (barre serveurs, liste DM, barre utilisateur) + CSP/polling/markdown corriges"}
+{"version":"9","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/bpcord.zip","note":"BpCord v9 : gestion token expire (401) + robustesse"}
