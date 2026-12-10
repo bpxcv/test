@@ -1,1 +1,1 @@
-{"version":"12","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"cb1538eafa57e0854a197fc306d2c4273b14e33da77056072877057393f57796","note":"v12 : les cases du bas remontent au-dessus du clavier"}
+{"version":"13","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"d06fbe302ddf7dd99a88d5bd45f8ae5104269bed35533842478f406743375805","note":"v13 : verification automatique des mises a jour toutes les 2 minutes"}
