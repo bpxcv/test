@@ -1,1 +1,1 @@
-{"version":"14","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"cbf8864b605925b00f5519b4fbee4f5ab703090454b683f260f955d80d199467","note":"v14 : diagnostic deplace dans Reglages, tableau non coupe, bouton Verifier les MAJ"}
+{"version":"15","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"f00d1718e5d5b172f679b06df44faa1a416e10165d300d4b45ed234598c1b197","note":"v15 : tableau - defilement clavier corrige (plus de saut, cases du bas visibles)"}
