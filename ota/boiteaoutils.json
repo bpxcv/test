@@ -1,1 +1,1 @@
-{"version":"19","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"225f8faf4251df4ec1bdf6e1df6b048f7629321063d1bdc01e9275c490540308","note":"v19 : fix OTA + tableau scrollable verticalement"}
+{"version":"20","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"e6091772309b70f0c950d1ccd3b97127a146f1e16c669dcee2d05a861d31a275","note":"v20 : clavier iOS - padding dynamique via visualViewport + scrollIntoView"}
