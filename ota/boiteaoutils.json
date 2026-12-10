@@ -1,1 +1,1 @@
-{"version":"13","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"d06fbe302ddf7dd99a88d5bd45f8ae5104269bed35533842478f406743375805","note":"v13 : verification automatique des mises a jour toutes les 2 minutes"}
+{"version":"14","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"cbf8864b605925b00f5519b4fbee4f5ab703090454b683f260f955d80d199467","note":"v14 : diagnostic deplace dans Reglages, tableau non coupe, bouton Verifier les MAJ"}
