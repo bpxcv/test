@@ -1,1 +1,1 @@
-{"version":"8","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","note":"Test OTA v8 : marqueur de version visible dans les Reglages"}
+{"version":"9","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"047bb108227ce702e0ca93a98b47cdeea6882f4deee2d86c861e7b518750d2cb","note":"v9 : correctif OTA (checksum) + marqueur version 9"}
