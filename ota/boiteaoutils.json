@@ -1,1 +1,1 @@
-{"version":"9","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"047bb108227ce702e0ca93a98b47cdeea6882f4deee2d86c861e7b518750d2cb","note":"v9 : correctif OTA (checksum) + marqueur version 9"}
+{"version":"10","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"9a168f6cac1a4afc9f870321732bff0d608afeea8ee16b537f9cd7c6d8d2c03d","note":"v10 : diagnostic deplace dans Reglages (cache par defaut)"}
