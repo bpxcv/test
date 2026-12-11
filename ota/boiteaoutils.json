@@ -1,1 +1,1 @@
-{"version":"22","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"06199d2d8217573440daae0a7627086799ec8e0ad6adc4242e7daf1846669162","note":"v22 : overlay plein ecran MAJ + console debug amelioree"}
+{"version":"23","url":"https://raw.githubusercontent.com/bpxcv/test/main/ota/boiteaoutils.zip","checksum":"d9c860defa6eab74b6d6219c71fe57bc27e1c831d8c8bcf663c86b9cc75cc15b","note":"v23 : overlay MAJ complet dans bridge.js + auto-apply + console debug inline styles"}
